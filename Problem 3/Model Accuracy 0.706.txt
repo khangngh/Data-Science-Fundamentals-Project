@@ -1,0 +1,90 @@
+Model Accuracy: 0.706
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Albert Einstein       0.75      1.00      0.86         3
+         Bob Marley       0.00      0.00      0.00         1
+         C.S. Lewis       1.00      1.00      1.00         1
+   Charles Bukowski       0.00      0.00      0.00         0
+          Dr. Seuss       1.00      1.00      1.00         2
+  Eleanor Roosevelt       0.00      0.00      0.00         1
+       J.K. Rowling       0.67      1.00      0.80         2
+        Jane Austen       0.50      1.00      0.67         1
+     Marilyn Monroe       1.00      0.50      0.67         2
+         Mark Twain       1.00      0.50      0.67         2
+Ralph Waldo Emerson       1.00      1.00      1.00         1
+    Suzanne Collins       0.00      0.00      0.00         1
+
+           accuracy                           0.71        17
+          macro avg       0.58      0.58      0.55        17
+       weighted avg       0.71      0.71      0.68        17
+
+
+--- Sample Predictions on Test Data ---
+
+Sample 1:
+  Text: "“A woman is like a tea bag; you never know how strong it is until it's in hot water.”"
+  Birth Year: 1884
+  True Author: Eleanor Roosevelt
+  Predicted Author: Albert Einstein
+
+Sample 2:
+  Text: "“If I were not a physicist, I would probably be a musician. I often think in music. I live my daydreams in music. I see my life in terms of music.”"
+  Birth Year: 1879
+  True Author: Albert Einstein
+  Predicted Author: Albert Einstein
+
+Sample 3:
+  Text: "“You may not be her first, her last, or her only. She loved before she may love again. But if she loves you now, what else matters? She's not perfect—you aren't either, and the two of you may never be perfect together but if she can make you laugh, cause you to think twice, and admit to being human and making mistakes, hold onto her and give her the most you can. She may not be thinking about you every second of the day, but she will give you a part of her that she knows you can break—her heart. So don't hurt her, don't change her, don't analyze and don't expect more than she can give. Smile when she makes you happy, let her know when she makes you mad, and miss her when she's not there.”"
+  Birth Year: 1945
+  True Author: Bob Marley
+  Predicted Author: Charles Bukowski
+
+Sample 4:
+  Text: "“A person's a person, no matter how small.”"
+  Birth Year: 1904
+  True Author: Dr. Seuss
+  Predicted Author: Dr. Seuss
+
+Sample 5:
+  Text: "“Finish each day and be done with it. You have done what you could. Some blunders and absurdities no doubt crept in; forget them as soon as you can. Tomorrow is a new day. You shall begin it serenely and with too high a spirit to be encumbered with your old nonsense.”"
+  Birth Year: 1803
+  True Author: Ralph Waldo Emerson
+  Predicted Author: Ralph Waldo Emerson
+
+Sample 6:
+  Text: "“You don’t forget the face of the person who was your last hope.”"
+  Birth Year: 1962
+  True Author: Suzanne Collins
+  Predicted Author: J.K. Rowling
+
+Sample 7:
+  Text: "“It is our choices, Harry, that show what we truly are, far more than our abilities.”"
+  Birth Year: 1965
+  True Author: J.K. Rowling
+  Predicted Author: J.K. Rowling
+
+Sample 8:
+  Text: "“Good friends, good books, and a sleepy conscience: this is the ideal life.”"
+  Birth Year: 1835
+  True Author: Mark Twain
+  Predicted Author: Jane Austen
+
+Sample 9:
+  Text: "“A wise girl kisses but doesn't love, listens but doesn't believe, and leaves before she is left.”"
+  Birth Year: 1926
+  True Author: Marilyn Monroe
+  Predicted Author: Marilyn Monroe
+
+Sample 10:
+  Text: "“Of course it is happening inside your head, Harry, but why on earth should that mean that it is not real?”"
+  Birth Year: 1965
+  True Author: J.K. Rowling
+  Predicted Author: J.K. Rowling
+
+=== SUMMARY ===
+==============================
+Total authors: 15
+Total quotes: 65
+Model accuracy: 0.7059
