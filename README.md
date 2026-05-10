@@ -1,4 +1,4 @@
-# Project 21: Phân tích Dữ liệu và Học máy (Data Science & Machine Learning)
+# Phân tích Dữ liệu và Học máy (Data Science & Machine Learning)
 
 ## Thành viên Thực hiện
 - **Nguyễn Hà Mạnh Khang**
